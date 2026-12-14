@@ -1,16 +1,44 @@
-## Hi there 👋
 
-<!--
-**HectorVGdev/HectorVGdev** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+# Héctor Villamediana
 
-Here are some ideas to get you started:
+**Estudiante de Desarrollo de Aplicaciones Web | Madrid, España**
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## Sobre mí
+
+Actualmente curso segundo de Desarrollo de Aplicaciones Web (DAW).
+
+Me interesa el desarrollo de software, especialmente la programación backend, las bases de datos y la ciberseguridad.
+
+Además de mi formación académica, realizo proyectos personales que me permiten explorar nuevas tecnologías, resolver problemas y ampliar mis conocimientos.
+
+## Tecnologías
+
+### Formación académica
+
+![Java](https://img.shields.io/badge/Java-ED8B00?style=flat-square&logo=openjdk&logoColor=white)
+![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=flat-square&logo=javascript&logoColor=black)
+![PHP](https://img.shields.io/badge/PHP-777BB4?style=flat-square&logo=php&logoColor=white)
+![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=flat-square&logo=html5&logoColor=white)
+![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=flat-square&logo=css3&logoColor=white)
+![MySQL](https://img.shields.io/badge/MySQL-4479A1?style=flat-square&logo=mysql&logoColor=white)
+
+### Tecnologías que estoy explorando
+
+![Laravel](https://img.shields.io/badge/Laravel-FF2D20?style=flat-square&logo=laravel&logoColor=white)
+![Python](https://img.shields.io/badge/Python-3776AB?style=flat-square&logo=python&logoColor=white)
+![Filament](https://img.shields.io/badge/Filament-F59E0B?style=flat-square&logoColor=white)
+
+### Herramientas
+
+![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
+![GitHub](https://img.shields.io/badge/GitHub-181717?style=flat-square&logo=github&logoColor=white)
+![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
+![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
+
+## Proyectos
+
+En este perfil comparto proyectos académicos y personales relacionados con el desarrollo de aplicaciones web, bases de datos y automatización.
+
+## Objetivo profesional
+
+Adquirir experiencia en el desarrollo de software, trabajar en equipo y continuar mejorando mis habilidades técnicas y profesionales.
