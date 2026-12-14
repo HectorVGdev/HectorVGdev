@@ -7,9 +7,11 @@
 
 Actualmente curso segundo de Desarrollo de Aplicaciones Web (DAW).
 
-Me interesa el desarrollo de software, especialmente la programación backend, las bases de datos y la ciberseguridad.
+Me interesa la creación de aplicaciones web, el diseño de interfaces y la aplicación de nuevas tecnologías a proyectos reales.
 
-Además de mi formación académica, realizo proyectos personales que me permiten explorar nuevas tecnologías, resolver problemas y ampliar mis conocimientos.
+En mi tiempo libre desarrollo proyectos personales, exploro nuevas herramientas y busco soluciones para convertir mis ideas en aplicaciones funcionales.
+
+Mi objetivo es seguir aprendiendo, adquirir experiencia profesional y descubrir nuevas áreas dentro del sector tecnológico.
 
 ## Tecnologías
 
