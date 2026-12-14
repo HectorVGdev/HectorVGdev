@@ -37,9 +37,15 @@ Mi objetivo es seguir aprendiendo, adquirir experiencia profesional y descubrir 
 ![VS Code](https://img.shields.io/badge/Visual_Studio_Code-007ACC?style=flat-square&logo=visualstudiocode&logoColor=white)
 ![Apache](https://img.shields.io/badge/Apache-D22128?style=flat-square&logo=apache&logoColor=white)
 
-## Proyectos
 
-En este perfil comparto proyectos académicos y personales relacionados con el desarrollo de aplicaciones web, bases de datos y automatización.
+## Proyectos destacados
+
+| Proyecto | Descripción | Estado |
+|---|---|---|
+| [AFONSAL](https://github.com/HectorVGdev/afonsal-showcase) | Web corporativa y sistema de gestión de contenidos para una empresa real. | Completado |
+| [Madrid Night](https://github.com/HectorVGdev/madridnight-showcase) | Plataforma de ocio y eventos en Madrid. | En desarrollo |
+| [1WebProject](https://github.com/Franciscosolorzano126/1WebProject) | Proyecto académico colaborativo realizado durante segundo de DAW. | En desarrollo |
+
 
 ## Objetivo profesional
 
